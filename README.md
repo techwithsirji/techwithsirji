@@ -10,7 +10,7 @@ Click a download link below and the file will download directly.
 
 | Software | What it does | Android Download | Windows Download |
 | --- | --- | --- | --- |
-| **K POS** | Shop billing and point-of-sale | [⬇️ KPOS8.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS8.apk) | [⬇️ KPOS-Sirji14.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS-Sirji14.exe) |
+| **K POS** | Shop billing and point-of-sale | [⬇️ KPOS8.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS8.apk) | [⬇️ KPOS-Sirji47.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS-Sirji47.exe) |
 | **K Keyboard** | Easy typing keyboard | [⬇️ KKeyboard56.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KKeyboard56.apk) | — |
 | **K VIN** | Vehicle VIN check and details | [⬇️ KVin5.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KVin5.apk) | [⬇️ VIN-Sirji21.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/VIN-Sirji21.exe) |
 | **K Garage** | Garage and workshop management | [⬇️ KGarage6.apk](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage6.apk) | [⬇️ KGarage-Sirji7.exe](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage-Sirji7.exe) |
