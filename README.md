@@ -10,7 +10,7 @@ Click a **Download** button below and the file will download directly.
 
 | Software | What it does | Android Download | Windows Download |
 | --- | --- | --- | --- |
-| **K POS** | Shop billing and point-of-sale | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS15.apk)<br>`KPOS15.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS-Sirji59.exe)<br>`KPOS-Sirji59.exe` |
+| **K POS** | Shop billing and point-of-sale | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS16.apk)<br>`KPOS16.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS-Sirji61.exe)<br>`KPOS-Sirji61.exe` |
 | **K Keyboard** | Easy typing keyboard | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KKeyboard58.apk)<br>`KKeyboard58.apk` | — |
 | **K VIN** | Vehicle VIN check and details | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KVin5.apk)<br>`KVin5.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/VIN-Sirji21.exe)<br>`VIN-Sirji21.exe` |
 | **K Garage** | Garage and workshop management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage6.apk)<br>`KGarage6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage-Sirji7.exe)<br>`KGarage-Sirji7.exe` |
@@ -31,7 +31,7 @@ Click a **Download** button below and the file will download directly.
 
 ## 🔗 Connect with Me
 
-- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-Z
+- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
 - **Telegram:** [@techwithsirji](https://t.me/techwithsirji)
 - **YouTube:** [@TechWithSirjiOfficial](https://www.youtube.com/@TechWithSirjiOfficial)
 - **Instagram:** [@techwithsirji](https://www.instagram.com/techwithsirji)
