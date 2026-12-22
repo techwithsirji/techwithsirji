@@ -10,34 +10,50 @@ Click a **Download** button below and the file will download directly. Only the 
 
 | Software | What it does | Android Download | Windows Download |
 | --- | --- | --- | --- |
-| **K POS** | Shop billing and point-of-sale | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS24.apk)<br>`KPOS24.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPOS-Sirji67.exe)<br>`KPOS-Sirji67.exe` |
-| **K Keyboard** | Easy typing keyboard | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KKeyboard58.apk)<br>`KKeyboard58.apk` | — |
-| **K Coloring Book** | Coloring book | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KColoringBook2.apk)<br>`KColoringBook2.apk` | — |
-| **K VIN** | Vehicle VIN check and details | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KVin9.apk)<br>`KVin9.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/VIN-Sirji25.exe)<br>`VIN-Sirji25.exe` |
-| **K Garage** | Garage and workshop management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage10.apk)<br>`KGarage10.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KGarage-Sirji11.exe)<br>`KGarage-Sirji11.exe` |
-| **K Rent** | Rent-a-car management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KRent5.apk)<br>`KRent5.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KRent-Sirji6.exe)<br>`KRent-Sirji6.exe` |
-| **K Label** | Create and print labels | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KLabel6.apk)<br>`KLabel6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KLabel-Sirji10.exe)<br>`KLabel-Sirji10.exe` |
-| **K Salary** | Salary calculation | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSalary5.apk)<br>`KSalary5.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSalary-Sirji3.exe)<br>`KSalary-Sirji3.exe` |
-| **K PDF** | PDF viewer with Edit/Move tools and 11 themes | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPDF10.apk)<br>`KPDF10.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KPDF-Sirji11.exe)<br>`KPDF-Sirji11.exe` |
-| **K Image Tools** | Work with images easily | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KImageTools5.apk)<br>`KImageTools5.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KImageTools-Sirji5.exe)<br>`KImageTools-Sirji5.exe` |
-| **K Music** | Music player | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KMusic9.apk)<br>`KMusic9.apk` | — |
-| **K Split** | Split and share amounts easily · [Install guide](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSplit-Install-Guide.txt) | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSplit3.apk)<br>`KSplit3.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/latest/download/KSplit-Sirji3.exe)<br>`KSplit-Sirji3.exe` |
-
-- **Android:** Download the `.apk` file.
-- **Windows:** Download the `.exe` file.
+| **K POS** | Shop billing and point-of-sale | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS26.apk) `KPOS26.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPOS-Sirji69.exe) `KPOS-Sirji69.exe` |
+| **K Keyboard** | Easy typing keyboard | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KKeyboard59.apk) `KKeyboard59.apk` | — |
+| **K VIN** | VIN decoder and vehicle check | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KVin10.apk) `KVin10.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/VIN-Sirji26.exe) `VIN-Sirji26.exe` |
+| **K Garage** | Garage and workshop management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage11.apk) `KGarage11.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KGarage-Sirji12.exe) `KGarage-Sirji12.exe` |
+| **K Rent** | Rent management | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KRent6.apk) `KRent6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KRent-Sirji7.exe) `KRent-Sirji7.exe` |
+| **K Label** | Label maker and printing | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KLabel7.apk) `KLabel7.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KLabel-Sirji11.exe) `KLabel-Sirji11.exe` |
+| **K Salary** | Salary and payroll helper | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSalary6.apk) `KSalary6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSalary-Sirji4.exe) `KSalary-Sirji4.exe` |
+| **K PDF** | PDF viewer with Edit/Move tools and page tools | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPDF11.apk) `KPDF11.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KPDF-Sirji12.exe) `KPDF-Sirji12.exe` |
+| **K Image Tools** | Image resize, compress and convert | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KImageTools6.apk) `KImageTools6.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KImageTools-Sirji6.exe) `KImageTools-Sirji6.exe` |
+| **K Music** | Music player | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KMusic10.apk) `KMusic10.apk` | — |
+| **K Split** | Bill splitting made easy | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSplit4.apk) `KSplit4.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSplit-Sirji4.exe) `KSplit-Sirji4.exe` |
+| **K Coloring Book** | Coloring book for kids and adults | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KColoringBook3.apk) `KColoringBook3.apk` | — |
+| **K Task** | Task and to-do manager | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KTask2.apk) `KTask2.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KTask-Sirji2.exe) `KTask-Sirji2.exe` |
+| **K Expense** | Daily expense tracker | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KExpense3.apk) `KExpense3.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KExpense-Sirji3.exe) `KExpense-Sirji3.exe` |
+| **K File Explorer** | File manager | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFileExplorer10.apk) `KFileExplorer10.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KFileExplorer-Sirji7.exe) `KFileExplorer-Sirji7.exe` |
+| **K Selector** | v1.2 floating selector + live translate — select anything and copy its text | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSelector3.apk) `KSelector3.apk` | [![Download](https://img.shields.io/badge/Download-2ea44f?style=for-the-badge)](https://github.com/techwithsirji/tech-with-sirji-software/releases/download/v1.0/KSelector-Sirji3.exe) `KSelector-Sirji3.exe` |
 
 > Note: Windows files need the .NET 8 Desktop Runtime installed once on your PC.
 
-## 📦 All Downloads
+## K POS Windows — Install Guide
 
-- **GitHub Release v1.0:** https://github.com/techwithsirji/tech-with-sirji-software/releases/tag/v1.0
-- **Google Drive:** https://drive.google.com/drive/folders/16MI2AUgRqkPd_ugkFRorJVnTnw2tG3C7
+K POS for Windows is available in two files. Both have the same features — choose any one:
 
-## 🔗 Connect with Me
+1. **Big file — `KPOS-Sirji70.exe` (on Google Drive only):** Download it from our Google Drive folder and just run it. No extra install needed.
+   👉 https://drive.google.com/drive/folders/1z7KjM9eJ3tR9kE_5yZl1rV2bQ1eTg8nN4sP
 
-- **Website:** https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
-- **Telegram:** [@techwithsirji](https://t.me/techwithsirji)
-- **YouTube:** [@TechWithSirjiOfficial](https://www.youtube.com/@TechWithSirjiOfficial)
-- **Instagram:** [@techwithsirji](https://www.instagram.com/techwithsirji)
+2. **Light file — `KPOS-Sirji69.exe`:** First install the **.NET 8 Desktop Runtime** once on your PC, then run the file.
+   👉 https://dotnet.microsoft.com/download/dotnet/8.0
 
-⭐ All software is free and works offline. Thank you for visiting!
+Both files open the same K POS. If one does not open, try the other one.
+
+## How to install
+
+- **Android:** Download the `.apk` file, open it, and tap Install. If your phone asks, allow installs from your browser.
+- **Windows:** Download the `.exe` file and double-click to open. If Windows shows a warning, click **More info → Run anyway**.
+
+## 🔗 Links
+
+- 🌐 Website: https://muse.ai/s/tech-with-sirji-website-uxq6xyzxexlcivxs/qcFgxu0nnb47ezLN9PS-zh-gV4Xf6qlXVdPtega-ZfY
+- 📱 Telegram: https://t.me/techwithsirji
+- ▶️ YouTube: https://www.youtube.com/@techwithsirji
+- 📸 Instagram: https://www.instagram.com/techwithsirji
+- 📦 All downloads (Release v1.0): https://github.com/techwithsirji/tech-with-sirji-software/releases/tag/v1.0
+
+---
+
+Made with ❤️ by **Tech With Sirji**. Please share your review and tell us any kami (shortcomings) you find — your feedback helps us improve.
